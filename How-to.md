@@ -1,11 +1,3 @@
-- [Installation](#installation)
-  * [1st way (from UI)](#1st-way--from-ui-)
-  * [2nd way (Install from URL)](#2nd-way--install-from-url-)
-  * [3rd way (Manual clone)](#3rd-way--manual-clone-)
-- [Usage](#usage)
-
-***
-
 # Installation
 ## 1st way (from UI)
 1. Go to "Extensions" tab

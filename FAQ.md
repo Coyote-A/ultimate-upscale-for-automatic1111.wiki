@@ -3,7 +3,7 @@ Enlarges the image with the selected upscaler, then divides the image into tiles
 ***
 
 # Parameters descriptions
-* **Denoise** - uses from default img2img field
+* **Denoise** - uses from default img2img field. We recommend 0.35 value for image enhancements, but if you don't wan't changes use 0.15-0.20
 * **Target size type** - Where to get the size of the final image
   * **From img2img settings** - Default img2img width and height sliders
   * **Custom size** - Built in width and height sliders. Max values - 8192

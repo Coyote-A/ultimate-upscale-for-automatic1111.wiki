@@ -1,0 +1,32 @@
+# How it works
+Enlarges the image with the selected upscaler, then divides the image into tiles and inpaints it. If the "Seams fix" option is set, then it additionally goes along the seams and redraws them.
+***
+
+# Parameters descriptions
+* **Denoise** - uses from default img2img field
+* **Target size type** - Where to get the size of the final image
+  * **From img2img settings** - Default img2img width and height sliders
+  * **Custom size** - Built in width and height sliders
+  * **Scale from image size** - Init image size multiplied by scale factor
+* **Redraw**
+  * **Upscaler** - upscale image before redrawing. Use what you like. Our recommendation - ESRGAN to photorealistic images, R-ESRGAN 4x+ for others (less requirements)
+  * **Type**
+    * **Linear** - All tiles processed one by one. column by column, row by row
+    * **Chess** - All tiles are processed in a checkerboard pattern. Reduces the chance of seam artifacts
+    * **None** - Disabled redraw. Use it when run generation without seam fix, see visible overlays or artifacts on seams and want to run just seam pass. Don't forget to put upscaled image as the source before
+  * **Tile size** - The size of the tile to be processed. The larger the tile, the less artifacts will be in the final image. For 2k 512px is usually enough
+  * **Padding** - How many pixels of neighboring tiles will be taken into account when processing a tile
+  * **Mask blur** - It is blur of masks used in tile masking. Set it to 12-16 on 512-768px tile size. Increase if you see seams.
+* **Seams fix** - Do not use it if result image haven't visible grid, it's just another redraw passes.
+  * **Type**
+    * **Bands pass** - It adds passes on just seams (rows and columns) and covers small area around them (width in ui). It requires less time than offset pass.
+    * **Half tile offset pass** - It adds 2 passes like redraw pass, but with a half-tile offset. One pass for rows with vertical gradient mask and one pass for columns with horizontal gradient mask. This pass covers bigger area than bands and mostly produces better result, but require more time.
+    * **Half tile offset + intersections pass** - It runs Half tile offset pass and then run extra pass on intersections with radial gradient mask
+    * **None** - Disabled seams fix. Default value
+  * **Denoise** - Denoise strength for seams fix
+  * **Width** - Redraw line width. Used only by "Band pass"
+  * **Padding** - How many pixels of image near seam will be taken into account when processing a tile
+  * **Mask blur** - It is blur of masks used in tile masking. Set it to 8-16 on 32px padding. Increase if increased padding.
+* **Save options**
+  * **Upscaled** - Enabled by default. Saving image from **Redraw**
+  * **Seams fix** - Disabled by default. Saving image after **Seams fix**

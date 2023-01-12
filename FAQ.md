@@ -6,7 +6,7 @@ Enlarges the image with the selected upscaler, then divides the image into tiles
 * **Denoise** - uses from default img2img field
 * **Target size type** - Where to get the size of the final image
   * **From img2img settings** - Default img2img width and height sliders
-  * **Custom size** - Built in width and height sliders
+  * **Custom size** - Built in width and height sliders. Max values - 8192
   * **Scale from image size** - Init image size multiplied by scale factor
 * **Redraw**
   * **Upscaler** - upscale image before redrawing. Use what you like. Our recommendation - ESRGAN to photorealistic images, R-ESRGAN 4x+ for others (less requirements)
@@ -30,3 +30,8 @@ Enlarges the image with the selected upscaler, then divides the image into tiles
 * **Save options**
   * **Upscaled** - Enabled by default. Saving image from **Redraw**
   * **Seams fix** - Disabled by default. Saving image after **Seams fix**
+
+Jopezzia's default settings:
+
+![1-ui](https://user-images.githubusercontent.com/17219767/212113796-63267256-823e-4b4c-822c-b89f19c24bb2.png)
+![2-ui](https://user-images.githubusercontent.com/17219767/212113809-67bbbda1-ab97-4f15-ad9b-bdb1bb5112ac.png)

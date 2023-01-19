@@ -35,3 +35,6 @@ Jopezzia's default settings:
 
 ![1-ui](https://user-images.githubusercontent.com/17219767/212113796-63267256-823e-4b4c-822c-b89f19c24bb2.png)
 ![2-ui](https://user-images.githubusercontent.com/17219767/212113809-67bbbda1-ab97-4f15-ad9b-bdb1bb5112ac.png)
+
+# I have AttributeError: module 'modules.images' has no attribute 'flatten' error
+Update your automatic1111 web-ui. At least to this commit https://github.com/AUTOMATIC1111/stable-diffusion-webui/commit/9441c28c947588d756e279a8cd5db6c0b4a8d2e4

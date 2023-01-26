@@ -38,3 +38,7 @@ Jopezzia's default settings:
 
 # I have AttributeError: module 'modules.images' has no attribute 'flatten' error
 Update your automatic1111 web-ui. At least to this commit https://github.com/AUTOMATIC1111/stable-diffusion-webui/commit/9441c28c947588d756e279a8cd5db6c0b4a8d2e4
+
+# I have something like RuntimeError: Given groups=1, weight of size [64, 3, 3, 3], expected input[1, 4, 256, 256] to have 3 channels, but got 4 channels instead error
+Try to set upscaler for img2img to none
+![3-img2img-upscale-none](https://user-images.githubusercontent.com/11600962/211805882-3f1334b8-18f1-4fd5-ab2c-27bd9d552ffd.png)

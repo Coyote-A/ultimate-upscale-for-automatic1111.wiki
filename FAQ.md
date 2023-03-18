@@ -14,7 +14,8 @@ Enlarges the image with the selected upscaler, then divides the image into tiles
     * **Linear** - All tiles processed one by one. column by column, row by row
     * **Chess** - All tiles are processed in a checkerboard pattern. Reduces the chance of seam artifacts
     * **None** - Disabled redraw. Use it when run generation without seam fix, see visible overlays or artifacts on seams and want to run just seam pass. Don't forget to put upscaled image as the source before
-  * **Tile size** - The size of the tile to be processed. The larger the tile, the less artifacts will be in the final image. For 2k 512px is usually enough
+  * **Tile width** - The width of the tile to be processed. The larger the tile, the less artifacts will be in the final image. For 2k 512px is usually enough
+  * **Tile height** - The height of the tile to be processed. The default is 0, in which case it is equal to the width. The larger the tile, the less artifacts will be in the final image. For 2k 512px is usually enough
   * **Padding** - How many pixels of neighboring tiles will be taken into account when processing a tile
   * **Mask blur** - It is blur of masks used in tile masking. Set it to 12-16 on 512-768px tile size. Increase if you see seams.
 * **Seams fix** - Do not use it if result image haven't visible grid, it's just another redraw passes.

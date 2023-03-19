@@ -22,5 +22,5 @@
 # Usage
 1. Send image to img2img (or manual load image to it)
 2. In "Script" field select "Ultimate SD upscale"
-3. Setup parameters (description on [[FAQ|faq]] page)
+3. Setup parameters (description on [[FAQ|faq#parameters-descriptions]] page)
 4. Click generate

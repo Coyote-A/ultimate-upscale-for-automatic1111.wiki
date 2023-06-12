@@ -43,3 +43,4 @@ Update your automatic1111 web-ui. At least to this commit https://github.com/AUT
 # I have something like RuntimeError: Given groups=1, weight of size [64, 3, 3, 3], expected input[1, 4, 256, 256] to have 3 channels, but got 4 channels instead error
 Try to set upscaler for img2img to none
 ![3-img2img-upscale-none](https://user-images.githubusercontent.com/11600962/211805882-3f1334b8-18f1-4fd5-ab2c-27bd9d552ffd.png)
+If that didn't help try to disable "Apply color correction to img2img results to match original colors" in settings.
